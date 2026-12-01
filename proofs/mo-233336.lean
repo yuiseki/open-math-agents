@@ -12,6 +12,5 @@ theorem OMA.disproof : ¬ (type_of% @OMA.S_mo_233336.main) := by
     (by simp)
     (by simp [Fin.sum_univ_two]; positivity)
     (by norm_num [Fin.sum_univ_two, ← le_sub_iff_add_le']; apply inv_le_one_of_one_le₀; exact_mod_cast Nat.le_add_left 1 bound)
-  have key' : bound + 1 ≤ bound := key
-  omega
+  simp_all
 
